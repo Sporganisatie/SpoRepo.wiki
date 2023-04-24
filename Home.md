@@ -35,7 +35,9 @@
     - [ ] etappes met type en starttijden
 
 ## Backend
-- [ ] deelname endpoint
+- [ ] deelname endpoints
+    - [ ] get deelname status
+    - [ ] add deelname (budget en gewoon voor ons 4)
 - [ ] teamselection verwijder renners ook uit etappe opstellingen
 - [ ] stage selection endpoints
     - [ ] get team
