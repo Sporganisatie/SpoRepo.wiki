@@ -16,7 +16,7 @@
     - [x] Current team
         - [x] Rider info
         - [x] remove button
-    - [] go to stage 1
+    - [ ] go to stage 1
 - [ ] Stage selection
     - [ ] back to team selection
     - [ ] stage navigation
