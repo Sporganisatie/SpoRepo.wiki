@@ -1,7 +1,7 @@
 # Week voor Giro start MVP:
 
-- [X] Clean landing page 
-    - [X] Button om huidige race te joinen
-    - [X] Redirect naar huidige race
-- [X] Team selection
-    - [✓] Lijst met renners
+- [] Clean landing page 
+    - [] Button om huidige race te joinen
+    - [] Redirect naar huidige race
+- [] Team selection
+    - [X] Lijst met renners
