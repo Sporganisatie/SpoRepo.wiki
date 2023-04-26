@@ -8,7 +8,7 @@
     - [ ] All riders
         - [x] Lijst met renners
         - [ ] Sorting
-        - [ ] Filter
+        - [x] Filter
         - [ ] Rider properties
         - [x] remove button
         - [x] add button
