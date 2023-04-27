@@ -25,12 +25,11 @@
         - [ ] add button
         - [ ] max 9 check
         - [ ] uitgevallen renners
-    - [ ] etappe info
-    - [ ] profiel etappe 1
+    - [ ] starttijd
+    - [ ] profielen
 - [ ] budgetswitch
-- [ ] Race data invullen
-    - [ ] budget
-    - [ ] etappes met type en starttijden
+
+
 
 ## Backend
 - [x] deelname endpoints
@@ -42,7 +41,11 @@
     - [ ] get klassementen
     - [ ] add
     - [ ] remove
-
+- [ ] Race data invullen
+    - [X] budget
+    - [X] etappes met type
+    - [X] etappe 1 starttijd
+    - [ ] profiel etappe 1
 
 # Giro start MVP:
 ## UI
@@ -68,3 +71,6 @@
     - [ ] (team comparison all)
 - [ ] stage selection endpoints
     - [ ] get klassementen
+- [ ] Race data invullen
+    - [ ] etappe starttijden
+    - [ ] etappe profielen
