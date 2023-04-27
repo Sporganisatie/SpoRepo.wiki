@@ -1,15 +1,15 @@
 # Week voor Giro start MVP:
 ## UI
-- [ ] Clean landing page 
-    - [ ] routing naar login of home page
-    - [ ] homepage Button om huidige race te joinen
-    - [ ] Redirect naar huidige race
-- [ ] Team selection
-    - [ ] All riders
+- [x] Clean landing page 
+    - [x] routing naar login of home page
+    - [x] homepage Button om huidige race te joinen
+    - [x] Redirect naar huidige race
+- [x] Team selection
+    - [x] All riders
         - [x] Lijst met renners
-        - [ ] Sorting
+        - [x] Sorting
         - [x] Filter
-        - [ ] Rider properties
+        - [x] Rider properties
         - [x] remove button
         - [x] add button
         - [x] selectable requirements
@@ -25,8 +25,6 @@
         - [ ] add button
         - [ ] max 9 check
         - [ ] uitgevallen renners
-    - [ ] klassementen top 5
-        - [ ] highlight renners
     - [ ] etappe info
     - [ ] profiel etappe 1
 - [ ] budgetswitch
@@ -35,9 +33,9 @@
     - [ ] etappes met type en starttijden
 
 ## Backend
-- [ ] deelname endpoints
-    - [ ] get deelname status
-    - [ ] add deelname (budget en gewoon voor ons 4)
+- [x] deelname endpoints
+    - [x] get deelname status
+    - [x] add deelname (budget en gewoon voor ons 4)
 - [ ] teamselection verwijder renners ook uit etappe opstellingen
 - [ ] stage selection endpoints
     - [ ] get team
@@ -55,7 +53,9 @@
     - [ ] (team comparison popup all)
     - [ ] (team comparison pop up per player)
     - [ ] (auto update)
-
+- [ ] Stage selection
+    - [ ] klassementen top 5
+        - [ ] highlight renners
 
 ## Backend
 - [ ] ophalen uitslag
@@ -66,3 +66,5 @@
     - [ ] get poule resuls
     - [ ] (team comparison 1v1)
     - [ ] (team comparison all)
+- [ ] stage selection endpoints
+    - [ ] get klassementen
