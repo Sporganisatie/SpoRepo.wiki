@@ -35,10 +35,9 @@
 - [x] deelname endpoints
     - [x] get deelname status
     - [x] add deelname (budget en gewoon voor ons 4)
-- [ ] teamselection verwijder renners ook uit etappe opstellingen
+- [x] teamselection verwijder renners ook uit etappe opstellingen
 - [ ] stage selection endpoints
     - [ ] get team
-    - [ ] get klassementen
     - [ ] add
     - [ ] remove
 - [ ] Race data invullen
