@@ -60,7 +60,7 @@
         - [ ] highlight renners
 
 ## Backend
-- [ ] ophalen uitslag
+- [x] ophalen uitslag
     - [ ] (automatisch ophalen)
 - [ ] stage result endpoints
     - [ ] get team results
