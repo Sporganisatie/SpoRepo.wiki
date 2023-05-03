@@ -27,7 +27,7 @@
         - [ ] uitgevallen renners
     - [ ] starttijd
     - [ ] profielen
-- [ ] budgetswitch
+- [x] budgetswitch
 
 
 
