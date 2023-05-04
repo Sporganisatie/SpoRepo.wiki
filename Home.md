@@ -17,13 +17,13 @@
         - [x] Rider info
         - [x] remove button
     - [ ] go to stage 1
-- [ ] Stage selection
-    - [ ] back to team selection
+- [x] Stage selection
+    - [x] back to team selection
     - [ ] stage navigation
-    - [ ] current team
-        - [ ] rider info
-        - [ ] add button
-        - [ ] max 9 check
+    - [x] current team
+        - [x] rider info
+        - [x] add button
+        - [x] max 9 check
         - [ ] uitgevallen renners
     - [ ] starttijd
     - [ ] (profielen)
