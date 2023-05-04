@@ -26,7 +26,7 @@
         - [ ] max 9 check
         - [ ] uitgevallen renners
     - [ ] starttijd
-    - [ ] profielen
+    - [ ] (profielen)
 - [x] budgetswitch
 
 
@@ -36,10 +36,12 @@
     - [x] get deelname status
     - [x] add deelname (budget en gewoon voor ons 4)
 - [x] teamselection verwijder renners ook uit etappe opstellingen
-- [ ] stage selection endpoints
-    - [ ] get team
-    - [ ] add
-    - [ ] remove
+- [x] stage selection endpoints
+    - [x] get team
+    - [x] add
+    - [x] remove
+    - [x] add kopman
+    - [x] remove kopman
 - [ ] Race data invullen
     - [X] budget
     - [X] etappes met type
