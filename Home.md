@@ -25,7 +25,7 @@
         - [x] add button
         - [x] max 9 check
         - [ ] uitgevallen renners
-    - [ ] starttijd
+    - [x] starttijd
     - [ ] (profielen)
 - [x] budgetswitch
 
@@ -73,6 +73,6 @@
 - [ ] stage selection endpoints
     - [ ] get klassementen
 - [ ] Race data invullen
-    - [ ] etappe starttijden
+    - [x] etappe starttijden
     - [ ] etappe profielen
 - [x] blokkeer teamselection calls
