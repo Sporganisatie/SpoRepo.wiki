@@ -19,7 +19,7 @@
     - [x] go to stage 1
 - [x] Stage selection
     - [x] back to team selection
-    - [ ] stage navigation
+    - [x] stage navigation
     - [x] current team
         - [x] rider info
         - [x] add button
