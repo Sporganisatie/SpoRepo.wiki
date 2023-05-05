@@ -75,4 +75,4 @@
 - [ ] Race data invullen
     - [ ] etappe starttijden
     - [ ] etappe profielen
-- [ ] blokkeer teamselection calls
+- [x] blokkeer teamselection calls
