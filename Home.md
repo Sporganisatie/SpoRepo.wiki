@@ -24,7 +24,7 @@
         - [x] rider info
         - [x] add button
         - [x] max 9 check
-        - [ ] uitgevallen renners
+        - [x] uitgevallen renners
     - [x] starttijd
     - [ ] (profielen)
 - [x] budgetswitch
@@ -50,10 +50,10 @@
 
 # Giro start MVP:
 ## UI
-- [ ] stage result
-    - [ ] poule table
+- [x] stage result
+    - [x] poule table
     - [ ] results
-    - [ ] team results
+    - [x] team results
     - [ ] (team comparison popup all)
     - [ ] (team comparison pop up per player)
     - [ ] (auto update)
@@ -63,13 +63,13 @@
 
 ## Backend
 - [x] ophalen uitslag
-    - [ ] (automatisch ophalen)
+    - [x] (automatisch ophalen)
 - [ ] stage result endpoints
-    - [ ] get team results
+    - [x] get team results
     - [ ] get renners uitslagen
-    - [ ] get poule resuls
+    - [x] get poule resuls
     - [ ] (team comparison 1v1)
-    - [ ] (team comparison all)
+    - [x] (team comparison all)
 - [ ] stage selection endpoints
     - [ ] get klassementen
 - [ ] Race data invullen
